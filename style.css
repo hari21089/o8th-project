@@ -1,0 +1,41 @@
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+body{
+  width: 100vw;
+  height: 100vh;
+  background-image: url(ssbg.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+#card_container{
+  border: 5px solid gray;
+  background: transparent;
+  backdrop-filter: blur(10px);
+  transition: 0.5s;
+  box-shadow:  0 0 15px white, 0 0 15px white;
+  animation: hari;
+  animation-duration: 1.8s;
+  height: 400px;
+}
+@keyframes hari{
+  from{
+    transform: translateY(500px);
+  }
+  to{
+
+  }
+}
+#card_container:hover{
+  box-shadow: 0 0 15px white, 0 0 50px white;
+  transform: translateY(-10px);
+  transition: 0.5s;
+}
+.main{
+  width: 800px;
+}
+
